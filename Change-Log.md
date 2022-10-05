@@ -1,4 +1,51 @@
-<p>1.0 Release Change Log</p>
+
+### Emerald's AdvTech \| v1.10
+
+Forge 1.16.5 - 36.2.35
+
+####  Changes
+---
+
+* Disabled Magnet Enchantment - The Magnet mod enchantment was disabled
+due to there being a magnet mod in the pack.
+* Turned down the number of Boss encounters due to lightning strikes a
+    night.
+
+#### Mods Added
+---
+
+* Dustrial Decor
+* Valhekusa Structures 
+* Block Carpentry 
+* Stalwart Dungeons
+* MaCaw's Fences 
+* MaCaw's Furniture 
+* MaCaw's Bridges 
+* MaCaw's Paths 
+* MaCaw's Windows 
+* MaCaw's roofs 
+* Additional Bars 
+* Decorative blocks 
+* End Remastered
+
+---
+End remastered changes the steps needed to open the end portal entirely.
+You now need 9 Unique ender eyes are now required to open the end
+portal. If you have found your Stronghold you will need to restart your
+world or delete the stronghold with MCA Selector, (Or find a new one) in order to experience
+the End Remastered Mod.
+
+---
+
+#### Mods removed
+---
+* Yangs Better Strongholds
+
+---
+
+
+
+### Emerald's AdvTech \| v1.00
 
 <p>&nbsp;</p>
 <p><em>Mods Removed:</em></p>
